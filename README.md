@@ -18,7 +18,7 @@ This is the source code to tek.aevl.us
         
 <p>Core services operate independently under strict control. Rather than relying on background automation, system consistency and routine maintenance are driven by custom-developed scripts, invoked on demand to ensure stability and adapt the infrastructure as needed.</p>
 
-        <h3>Capabilities</h3>
+        Capabilities
 <ul>
     <li>Architecting and maintaining independent, federated platforms</li>
     <li>Managing distributed nodes across core internal infrastructure</li>
